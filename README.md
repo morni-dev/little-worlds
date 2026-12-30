@@ -1,5 +1,6 @@
 # Little Worlds · Personal Web Studio
 
+Little Worlds 是一款免费的交互式个人网站设计工具。你可以从真实的网站案例中汲取灵感，自由探索不同的布局与配色，实时预览设计效果，并将自己的设计想法转化为完整的建站提示词，交给 AI 编程助手实现。
 A free, interactive design studio for people who want to build a personal website with their own visual style. Explore original layout studies inspired by real sites, try different layouts and colors, preview a design, and turn your choices into a detailed prompt for a coding assistant.
 
 ## Features
