@@ -1,0 +1,3 @@
+export function Header() { return <>
+<header className={"header wrap"}><a className={"logo"} href={"#top"}><svg width={"38"} height={"38"} viewBox={"0 0 38 38"} fill={"none"} aria-hidden={"true"}><path d={"M4 33V5H33V33H4Z"} stroke={"currentColor"} strokeWidth={"1.4"}></path><path d={"M4 19C12 19 20 13 20 5M20 33C20 25 25 19 33 19M20 5V33"} stroke={"currentColor"} strokeWidth={"1.4"}></path></svg><span>{"Little Worlds"}<small>{"PERSONAL WEB STUDIO"}</small></span></a><nav aria-label={"Main navigation"}><a href={"#cases"}>{"Inspiration"}</a><a href={"#resources"}>{"Resources"}</a><a href={"#atelier"}>{"Design studio"}</a><a href={"#guide"}>{"Build guide"}</a></nav><a className={"navcta"} href={"#atelier"}>{"Get started"}</a></header>
+</>; }
